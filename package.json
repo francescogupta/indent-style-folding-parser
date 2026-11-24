@@ -1,6 +1,6 @@
 {
   "name": "indent-style-folding-parser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Converts indented text into a tree structure based on leading whitespace.",
   "type": "module",
   "main": "src/index.js",
